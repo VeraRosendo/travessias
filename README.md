@@ -7,8 +7,6 @@ Arquivos: `index.html` (a história da própria Vera, piloto do produto, tema az
 
 Regras do produto:
 - Foco em legado, processos, superações e realizações; nada de exposição de terceiros.
-- Nas histórias, não citar nomes de maridos ou parceiros, apenas dos filhos.
-- O site público não menciona a fase de "laboratório vivo".
 - Rodapé: "© [ano] BioTravessias" + "Produção, revisão e edição: Vera Rosendo · Pesquisa, redação e desenvolvimento técnico: Claude (IA)." Acima, a linha "História contada por [nome], em suas próprias palavras."
 
 ## Pauta de publicações
